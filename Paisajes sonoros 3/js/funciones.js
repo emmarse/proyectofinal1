@@ -1,0 +1,3 @@
+// ubicacion: js/funciones.js
+
+
